@@ -1,0 +1,191 @@
+import numpy as np
+
+
+def calc_ti6al4v_conductivity(
+    temperature: float | np.ndarray,
+) -> float | np.ndarray:
+    """Calculate Ti 6Al 4V thermal conductivity at the given temperature."""
+
+    ti_conductivity = np.zeros((35, 2))
+
+    ti_conductivity[:, 0] = [
+        194,
+        214,
+        233,
+        248,
+        273,
+        287,
+        296,
+        322,
+        372,
+        419,
+        477,
+        519,
+        569,
+        612,
+        656,
+        714,
+        765,
+        812,
+        858,
+        905,
+        924,
+        954,
+        998,
+        1051,
+        1105,
+        1144,
+        1169,
+        1194,
+        1237,
+        1283,
+        1312,
+        1380,
+        1430,
+        1478,
+        1532,
+    ]
+
+    ti_conductivity[:, 1] = [
+        5,
+        5.2,
+        5.4,
+        5.6,
+        6,
+        6.1,
+        6.3,
+        6.6,
+        7.2,
+        7.9,
+        8.7,
+        9.2,
+        9.7,
+        10.3,
+        11.1,
+        11.9,
+        12.4,
+        13.1,
+        14,
+        14.3,
+        14.7,
+        16.2,
+        17.4,
+        18.6,
+        20,
+        21,
+        22.5,
+        26.2,
+        32,
+        42.7,
+        35.2,
+        25.5,
+        25.2,
+        26.2,
+        27,
+    ]
+
+    conductivity = np.interp(
+        temperature,
+        ti_conductivity[:, 0],
+        ti_conductivity[:, 1],
+        left=np.nan,
+        right=np.nan,
+    )
+
+    return conductivity
+
+
+def calc_ti6al4v_heat_capacity(
+    temperature: float | np.ndarray,
+) -> float | np.ndarray:
+    """Calculate Ti 6Al 4V heat capacity at the given temperature."""
+
+    ti_heat_capacity = np.zeros((36, 2))
+
+    ti_heat_capacity[:, 0] = [
+        194,
+        250,
+        273,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1050,
+        1100,
+        1150,
+        1175,
+        1200,
+        1225,
+        1250,
+        1275,
+        1300,
+        1325,
+        1350,
+        1375,
+        1400,
+        1450,
+        1500,
+        1550,
+        1600,
+        1650,
+    ]
+
+    ti_heat_capacity[:, 1] = [
+        489,
+        514,
+        523,
+        534,
+        551,
+        565,
+        580,
+        598,
+        611,
+        626,
+        632,
+        648,
+        658,
+        670,
+        681,
+        693,
+        710,
+        736,
+        771,
+        810,
+        862,
+        893,
+        968,
+        1045,
+        1200,
+        1510,
+        1257,
+        993,
+        906,
+        788,
+        747,
+        750,
+        746,
+        757,
+        754,
+        757,
+    ]
+
+    heat_capacity = np.interp(
+        temperature,
+        ti_heat_capacity[:, 0],
+        ti_heat_capacity[:, 1],
+        left=np.nan,
+        right=np.nan,
+    )
+
+    return heat_capacity

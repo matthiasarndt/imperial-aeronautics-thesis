@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+
+# Generated analysis figures and animations
+/case1_*.png
+/case1_*.gif
+/case2_*.png
+/case2_*.gif
+/scripts/case1_*.png
+/scripts/case1_*.gif
+/scripts/case2_*.png
+/scripts/case2_*.gif
