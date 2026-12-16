@@ -320,7 +320,7 @@ shock behaviour accurately during interpolation.
 
 #### Reference temperature and gas properties
 
-The reference-temperature expression (Equation 5) depends on gas properties
+The reference-temperature expression depends on gas properties
 (specific heat and Prandtl number), which themselves depend on the reference
 temperature. This coupled system is solved using bisection (also known as
 binary search or interval halving). In practice, five iterations of five to
@@ -461,7 +461,7 @@ geometries with smaller features (in the order of magnitude of 1mm or smaller).
 <p align="center"><img src="data/Time_Step_Independence_white_background.png" alt="Time-step independence study" width="420"></p>
 <p align="center"><em>Time-step independence study</em></p>
 
-### Case 1: Streamwise
+### Streamwise Analysis
 
 #### Methods
 
@@ -524,7 +524,7 @@ Unlike emissivity and conductivity, heat capacity and density do not show
 much potential. Heat capacity takes time to ramp up to the point where it
 becomes a useful tool over longer-duration flights.
 
-### Case 2: Spanwise
+### Spanwise Analysis
 
 #### Methods
 
