@@ -1,6 +1,6 @@
 # Hydrodynamic Effects of Advanced Materials for Hypersonic Vehicles
 
-This README summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London.
+This README summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London between 2021 and 2022. 
 
 Included is the source code used to generate results (originally written in Matlab, but since ported to Python), as well project aims, methodology, and selected results.
 
