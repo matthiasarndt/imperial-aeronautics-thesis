@@ -28,10 +28,10 @@ src/
 
 # 1. Project Aims
 
-The focus of this research project was to consider how turbulent transition could be delayed in hypersonic boundary layers. Incuded turbulence increses
-aerodynamic heating and skin friction, impacting hypersonic vehicle performance. 
+The focus of this research project was to consider how turbulent transition could be delayed in hypersonic boundary layers, which can massively increase
+aerodynamic heating and skin friction, with large impacts on hypersonic vehicle performance. 
 
-Research at Imperial College London has shown that the development of turbulence can be
+Research at Imperial College London which this project supported, has shown that the development of turbulence can be
 offset by the introduction of a 100K temperature variation across the
 spanwise axis of a hypersonic vehicle at intervals of 1-10mm.
 
