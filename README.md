@@ -1,4 +1,4 @@
-# Hydrodynamic Effects of Advanced Materials for Hypersonic Vehicles
+# Hydrodynamic Effects of Advanced Materials for Hypersonic Re-entry Vehicles
 
 This repo summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London between 2021 and 2022. 
 
