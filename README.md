@@ -49,13 +49,15 @@ The aims and objectives of the project were:
 
 # 2. Methodology
 
-To satisfy the aims and objectives of this project, as laid out above, it is important to coonsider all thermodynamic aspects of a hypersonic vehicle in flight.
-One of the most crucial is aerodynamic heating produced by the interaction of
-the vehicle with the hypersonic compressible boundary layer. The methodology in this section shows how this can be modelled in confjuction with a complex heat transfer model, using partial differential equations and a numerical mesh. 
+To satisfy the aims and objectives of this project, as laid out above, it is important to consider all thermodynamic aspects of a hypersonic vehicle in flight.
+
+One of the most crucial is the aerodynamic heating produced by the interaction of the vehicle with the compressible hypersonic boundary layer. 
+
+The methodology in this section shows how this can be modelled in confjuction with a complex heat transfer model, using partial differential equations and a numerical mesh, over a 2D geometry case. 
 
 ## Geometry
 
-The illustrated 2D geometry consists of two components: a wedge acting as a
+The 2D geometry modelled consists of two components: a wedge acting as a
 shock generator, followed by a plate. This geometry forms the foundation of
 The heat-transfer models described below. Each component is selected for its
 simplicity. Analytical relations for oblique-shock growth around a wedge and
