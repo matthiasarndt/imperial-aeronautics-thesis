@@ -2,7 +2,7 @@
 
 This repo summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London between 2021 and 2022. 
 
-Included is the source code used to generate results (originally written in Matlab, but since ported to Python), as well as project aims, methodology, and selected results.
+Included is the source code used to generate results, example scripts, as well as project aims, methodology, and selected results.
 
 The scripts and source modules are organised as follows:
 
@@ -28,9 +28,10 @@ src/
 
 # 1. Project Aims
 
-The focus of this research project was to consider how turbulent transition
-could be delayed in hypersonic boundary layers. Incuded turbulence increses
-aerodynamic heating and skin friction, impacting hypersonic vehicle performance. Research at Imperial College London has shown that the development of turbulence can be
+The focus of this research project was to consider how turbulent transition could be delayed in hypersonic boundary layers. Incuded turbulence increses
+aerodynamic heating and skin friction, impacting hypersonic vehicle performance. 
+
+Research at Imperial College London has shown that the development of turbulence can be
 offset by the introduction of a 100K temperature variation across the
 spanwise axis of a hypersonic vehicle at intervals of 1-10mm.
 
@@ -41,19 +42,16 @@ from the boundary layer.
 
 The aims and objectives of the project were:
 
-- Explored the mechanisms relevant to delaying transition to turbulence
-- Identified the relevant thermophysical material properties by constructing an
-  aerothermal hypersonic heat-transfer model
-- Identified material combinations that satisfied these constraints
-- Examined the limitations and viability of the approach
+1. Explore the mechanisms relevant to delaying transition to turbulence
+2. Identift the relevant thermophysical material properties by constructing an aerothermal hypersonic heat-transfer model
+3. Identify material combinations that satisfied these constraints
+4. Examine the limitations and viability of the approach
 
 # 2. Methodology
 
-To find the answers to the questions laid out in the summary of the literature
-review, one must consider all thermodynamic aspects of the vehicle in flight.
+To satisfy the aims and objectives of this project, as laid out above, it is important to coonsider all thermodynamic aspects of a hypersonic vehicle in flight.
 One of the most crucial is aerodynamic heating produced by the interaction of
-the vehicle with the hypersonic compressible boundary layer. This is a
-fundamental design consideration for hypersonic vehicles.
+the vehicle with the hypersonic compressible boundary layer. The methodology in this section shows how this can be modelled in confjuction with a complex heat transfer model, using partial differential equations and a numerical mesh. 
 
 ## Geometry
 
