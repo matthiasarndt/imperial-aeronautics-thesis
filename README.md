@@ -1,6 +1,6 @@
 # Hydrodynamic Effects of Advanced Materials for Hypersonic Vehicles
 
-This README summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London between 2021 and 2022. 
+This repo summarises my MSc Advanced Aeronautics thesis, undertaken at Imperial College London between 2021 and 2022. 
 
 Included is the source code used to generate results (originally written in Matlab, but since ported to Python), as well as project aims, methodology, and selected results.
 
@@ -29,8 +29,8 @@ src/
 # 1. Project Aims
 
 The focus of this research project was to consider how turbulent transition
-could be delayed in hypersonic boundary layers. Turbulence induced increased
-aerodynamic heating and skin friction. The development of turbulence could be
+could be delayed in hypersonic boundary layers. Incuded turbulence increses
+aerodynamic heating and skin friction, impacting hypersonic vehicle performance. Research at Imperial College London has shown that the development of turbulence can be
 offset by the introduction of a 100K temperature variation across the
 spanwise axis of a hypersonic vehicle at intervals of 1-10mm.
 
@@ -39,26 +39,11 @@ ability of different materials to passively generate this 100K temperature
 variation on the surface of a hypersonic vehicle, in response to heat transfer
 from the boundary layer.
 
-Conductivity was the most important material property. Materials exhibiting a
-conductivity of 0.1 W/mK were the most versatile, with applications to the
-widest variety of design conditions. Materials in the 1-10 W/mK range also
-showed great promise when coupled with a higher-conductivity material.
-Emissivity could also produce the desired variation, but was heavily
-dependent on the flight conditions. For example, a 100K temperature
-difference was produced with an oblique shock strength of 10 degrees at Mach
-7.5 below 13km. Heat capacity and density had only a negligible impact on the
-wall temperature.
-
-The resulting material-selection conclusions were paired with other important
-considerations, such as thermal expansion, service temperature and yield
-strength. The objective was to show which material classes were relevant, and
-how they interacted to produce optimal results.
-
 The aims and objectives of the project were:
 
 - Explored the mechanisms relevant to delaying transition to turbulence
-- Identified the relevant thermophysical material properties by constructing a
-  heat-transfer model
+- Identified the relevant thermophysical material properties by constructing an
+  aerothermal hypersonic heat-transfer model
 - Identified material combinations that satisfied these constraints
 - Examined the limitations and viability of the approach
 
