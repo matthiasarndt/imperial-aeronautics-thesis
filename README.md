@@ -57,7 +57,7 @@ The methodology in this section shows how this can be modelled in conjunction wi
 
 The 2D geometry modelled consists of two components: a wedge acting as a
 shock generator, followed by a plate. This geometry forms the foundation of
-The heat-transfer models described below. Each component is selected for its
+the heat-transfer models described below. Each component is selected for its
 simplicity. Analytical relations for oblique-shock growth around a wedge and
 wall heating on a flat plate are well understood and documented.
 
