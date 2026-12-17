@@ -49,11 +49,9 @@ The aims and objectives of the project were:
 
 # 2. Methodology
 
-To satisfy the aims and objectives of this project, as laid out above, it is important to consider all thermodynamic aspects of a hypersonic vehicle in flight.
+To satisfy the aims and objectives of this project, as laid out above, it is important to consider all thermodynamic aspects of a hypersonic vehicle in flight. One of the most crucial is the aerodynamic heating produced by the interaction of the vehicle with the compressible hypersonic boundary layer. 
 
-One of the most crucial is the aerodynamic heating produced by the interaction of the vehicle with the compressible hypersonic boundary layer. 
-
-The methodology in this section shows how this can be modelled in confjuction with a complex heat transfer model, using partial differential equations and a numerical mesh, over a 2D geometry case. 
+The methodology in this section shows how this can be modelled in conjunction with a complex heat transfer model, using partial differential equations and a numerical mesh, over a 2D geometry. 
 
 ## Geometry
 
