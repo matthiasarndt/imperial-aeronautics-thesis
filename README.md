@@ -31,7 +31,7 @@ src/
 The focus of this research project was to consider how turbulent transition could be delayed in hypersonic boundary layers, which can massively increase
 aerodynamic heating and skin friction, with large impacts on hypersonic vehicle performance. 
 
-Research at Imperial College London which this project supported, has shown that the development of turbulence can be
+Research at Imperial College London, which this project supported, has shown that the development of turbulence can be
 offset by the introduction of a 100K temperature variation across the
 spanwise axis of a hypersonic vehicle at intervals of 1-10mm.
 
@@ -43,7 +43,7 @@ from the boundary layer.
 The aims and objectives of the project were:
 
 1. Explore the mechanisms relevant to delaying transition to turbulence
-2. Identift the relevant thermophysical material properties by constructing an aerothermal hypersonic heat-transfer model
+2. Identify the relevant thermophysical material properties by constructing an aerothermal hypersonic heat-transfer model
 3. Identify material combinations that satisfied these constraints
 4. Examine the limitations and viability of the approach
 
@@ -73,7 +73,7 @@ conditions. Oblique shocks are also much simpler to model than bow shocks.
 
 ## Mathematical modelling and expressions
 
-The overarching assumptions are that the flow is laminar and has a low
+The overarching assumptions are that the initial flow is laminar and has a low
 Reynolds number. This assumption is made because of the low density and
 viscosity of the upper atmosphere, where re-entry vehicles fly.
 
